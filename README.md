@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/acorn-banner-dark.png">
+  <img alt="acorn" src="art/acorn-banner-light.png">
+</picture>
+
 [![Latest Stable Version](https://poser.pugx.org/myerscode/acorn/v/stable)](https://packagist.org/packages/myerscode/acorn)
 [![Total Downloads](https://poser.pugx.org/myerscode/acorn/downloads)](https://packagist.org/packages/myerscode/acorn)
 [![PHP Version Require](http://poser.pugx.org/myerscode/acorn/require/php)](https://packagist.org/packages/myerscode/acorn)
